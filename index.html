@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>emmm ola</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .huge-emoji {
+            font-size: 90px;
+            text-align: center;
+            margin: 10px auto;
+            display: block;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+<div id="hearts"></div>
+
+<section id="screen1" class="screen active">
+    <div class="card">
+        <span class="huge-emoji">🥺</span>
+        <h1 class="title">hola tilin <br>me etstrañas?</h1>
+        <div class="buttons">
+            <button id="yesBtn">SII te amo Xime <span class="heart">♥</span></button>
+            <button id="noBtn">NO</button>
+        </div>
+    </div>
+</section>
+
+<section id="screen2" class="screen">
+    <div class="card large">
+        <h1 class="title">qiero verte que día y hora puedes?</h1>
+        <span class="huge-emoji">📅🙈</span>
+        
+        <h2 class="subtitle">Selecciona una fecha</h2>
+        <div id="calendar" class="calendar"></div>
+        
+        <h2 class="subtitle">Selecciona una hora</h2>
+        <div id="timeGrid" class="timeGrid">
+            <button class="time">10:00 AM</button>
+            <button class="time">11:00 AM</button>
+            <button class="time">12:00 PM</button>
+            <button class="time">1:00 PM</button>
+            <button class="time">2:00 PM</button>
+            <button class="time">3:00 PM</button>
+            <button class="time">4:00 PM</button>
+            <button class="time">5:00 PM</button>
+            <button class="time">6:00 PM</button>
+            <button class="time">7:00 PM</button>
+        </div>
+        <button id="dateBtn" class="next">Sigiente</button>
+    </div>
+</section>
+
+<section id="screen3" class="screen">
+    <div class="card large">
+        <h1 class="title">emm y q qieres hacer</h1>
+        <span class="huge-emoji">🫪🔥</span>
+        
+        <div class="foodGrid">
+            <button class="foodOption">🤩 <span>ir a comer</span></button>
+            <button class="foodOption">😘 <span>ir a comer</span></button>
+            <button class="foodOption">😍 <span>ven a mi casa</span></button>
+            <button class="foodOption">🥰 <span>verte te amo xime</span></button>
+            <button class="foodOption">🥹 <span>ir al cine</span></span></button>
+            <button class="foodOption">😉 <span>ir a comer</span></button>
+        </div>
+        <button id="foodBtn" class="next">sigiente</button>
+    </div>
+</section>
+
+<section id="screen4" class="screen">
+    <div class="card finalCard">
+        <h1 class="successTitle">OKKK te extraño</h1>
+        <span class="huge-emoji">☹️😢😔🙁</span>
+        
+        <div class="summary">
+            <div class="summaryItem"><span class="emoji">📅</span><span id="summaryDate">Fecha...</span></div>
+            <div class="summaryItem"><span class="emoji">⏰</span><span id="summaryTime">Hora...</span></div>
+            <div class="summaryItem"><span class="emoji">🥹</span><span id="summaryFood">Comida...</span></div>
+        </div>
+        <p class="ending">ok no me odies</p>
+        <p class="footerText">(emm perdón por haberte bloqeado 🥹)</p>
+    </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
